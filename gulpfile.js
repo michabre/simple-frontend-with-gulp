@@ -5,7 +5,6 @@ const plumber = require("gulp-plumber");
 const rename = require("gulp-rename");
 const concat = require("gulp-concat");
 const cssnano = require("gulp-cssnano");
-const minify = require("gulp-minify");
 const uglify = require("gulp-uglify");
 
 // directories
@@ -32,13 +31,6 @@ function scripts() {
   return src(dir.js)
     .pipe(concat("scripts.js"))
     .pipe(dest(dir.scripts))
-    .pipe(
-      minify({
-        ext: {
-          min: ".js",
-        },
-      })
-    )
     .pipe(uglify())
     .pipe(rename({ suffix: ".min" }))
     .pipe(dest(dir.scripts));
