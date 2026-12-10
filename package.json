@@ -8,7 +8,7 @@
     "braces": "file:vendor/braces",
     "bulma": "^0.9.4",
     "copy-props": "^4.0.0",
-    "cssnano": "^7.1.2",
+    "cssnano": "^10.1.0",
     "dot-prop": "^8.0.2",
     "engine.io": "^6.6.10",
     "gulp": "^5.0.1",
