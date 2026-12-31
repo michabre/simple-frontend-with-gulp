@@ -10,7 +10,7 @@
     "copy-props": "^4.0.0",
     "cssnano": "^7.1.2",
     "dot-prop": "^8.0.2",
-    "engine.io": "^6.6.10",
+    "engine.io": "^6.6.13",
     "gulp": "^5.0.1",
     "gulp-concat": "^2.6.*",
     "gulp-cssnano": "^2.1.3",
